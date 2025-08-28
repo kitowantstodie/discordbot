@@ -23,3 +23,7 @@ author = "agent"
 task = "shell.exec"
 args = "pip install discord.py python-dotenv aiohttp aiofiles google-api-python-client google-auth google-auth-oauthlib google-auth-httplib2 && python main.py"
 waitForPort = 5000
+
+[[ports]]
+localPort = 5000
+externalPort = 80
